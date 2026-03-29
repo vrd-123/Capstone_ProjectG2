@@ -1,0 +1,39 @@
+# Core dependencies for all 5 notebooks
+# Install with: pip install -r requirements.txt
+
+# PDF Processing
+PyMuPDF==1.24.0              # PDF text extraction (fitz)
+
+# HTTP & Downloads
+requests==2.31.0             # PDF downloader, FHIR API calls
+tqdm==4.66.2                 # Progress bars in notebooks
+
+# Embeddings & Vector DB
+openai==1.30.1               # text-embedding-ada-002 + GPT-4
+faiss-cpu==1.8.0             # Facebook FAISS vector search (CPU version)
+
+# PHI Masking
+presidio-analyzer==2.2.354   # Microsoft Presidio NLP entity detection
+presidio-anonymizer==2.2.354 # Microsoft Presidio anonymization engine
+transformers==4.40.0         # Required by Presidio spacy-based models
+spacy==3.7.4                 # NLP models for Presidio
+
+# FHIR Client
+fhirclient==4.1.0            # FHIR R4 resource access
+
+# Notebook & Data
+jupyter==1.0.0               # Jupyter notebooks
+notebook==7.2.0
+ipywidgets==8.1.2            # tqdm notebook widgets
+pandas==2.2.2                # Data analysis for evaluation
+numpy==1.26.4                # Arrays + similarity ops
+
+# UI (Day 5+)
+streamlit==1.35.0            # Patient-facing chat interface
+
+# Environment & Utilities
+python-dotenv==1.0.1         # Load .env files
+tiktoken==0.7.0              # Token counting (OpenAI tokenizer)
+
+# After install, run this to download the spaCy model for Presidio:
+# python -m spacy download en_core_web_lg

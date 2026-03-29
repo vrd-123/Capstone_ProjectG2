@@ -1,0 +1,13 @@
+{
+  "total_pdfs": 27,
+  "processed_pdfs": 27,
+  "skipped_pdfs": 0,
+  "total_pages": 0,
+  "total_chunks": 7958,
+  "chunks_by_manual": {
+    "100-02": 2551,
+    "100-03": 1308,
+    "100-04": 4099
+  },
+  "processed_at": "2026-03-28T13:17:58.015728Z"
+}
